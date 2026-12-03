@@ -1,0 +1,8 @@
+.vs/
+node_modules/
+dist/
+test-output/
+# podpisové klíče sem nikdy nepatří
+*.jks
+*.keystore
+keystore.properties

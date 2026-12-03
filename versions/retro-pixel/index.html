@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' file:; script-src 'self' file:; style-src 'self' file:; img-src 'self' file: data:; media-src 'self' data:">
+  <meta name="theme-color" content="#05030c">
+  <title>Rudy a ztracené krystaly</title>
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="game" width="426" height="240"></canvas>
+
+  <div id="touch" class="hidden">
+    <div class="pad left">
+      <button data-k="left" aria-label="Doleva">◀</button>
+      <button data-k="right" aria-label="Doprava">▶</button>
+    </div>
+    <div class="pad right">
+      <button data-k="run" aria-label="Běh / oheň">B</button>
+      <button data-k="jump,confirm" aria-label="Skok">A</button>
+    </div>
+    <button id="tpause" data-k="start" aria-label="Pauza">II</button>
+  </div>
+
+  <script src="js/rudy.min.js"></script>
+</body>
+</html>

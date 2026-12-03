@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' file:; script-src 'self' file:; style-src 'self' file:; img-src 'self' file: data:; media-src 'self' data:">
+  <meta name="theme-color" content="#05030c">
+  <title>Rudy a ztracené krystaly</title>
+  <link rel="icon" href="icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-title" content="Rudy">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="game" width="426" height="240"></canvas>
+
+  <div id="touch" class="hidden">
+    <div class="dpad" data-g="dpad">
+      <button class="tb dir" data-k="left" aria-label="Doleva" data-t-aria="Doleva">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path class="ico-fill" d="M30 11 L15 24 L30 37 Z"/></svg>
+      </button>
+      <button class="tb dir" data-k="right" aria-label="Doprava" data-t-aria="Doprava">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path class="ico-fill" d="M18 11 L33 24 L18 37 Z"/></svg>
+      </button>
+    </div>
+    <div class="act" data-g="act">
+      <button class="tb run" data-k="run" aria-label="Běh, s plamínkem ohnivá střela" data-t-aria="Běh, s plamínkem ohnivá střela">
+        <svg class="ico-run" viewBox="0 0 48 48" aria-hidden="true"><path class="ico-line" d="M11 13 L22 24 L11 35 M25 13 L36 24 L25 35"/></svg>
+        <svg class="ico-fire" viewBox="0 0 48 48" aria-hidden="true">
+          <path class="flame-out" d="M24 4 C26 13 36 17 36 29 A12 12 0 0 1 12 29 C12 22 16 19 18 13 C20.5 16.5 21.5 19 21.5 22.5 C24 18 25.5 11 24 4 Z"/>
+          <path class="flame-in" d="M24 22 C25.5 27 30 28.5 30 33 A6 6 0 0 1 18 33 C18 29 22.5 27.5 24 22 Z"/>
+        </svg>
+        <span class="lbl-run" data-t="Běh">Běh</span><span class="lbl-fire" data-t="Oheň">Oheň</span>
+      </button>
+      <button class="tb jump" data-k="jump,confirm" aria-label="Skok" data-t-aria="Skok">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path class="ico-line" d="M24 33 V11 M13.5 21 L24 10.5 L34.5 21"/><path class="ico-line thin" d="M13 40 H35"/></svg>
+        <span data-t="Skok">Skok</span>
+      </button>
+    </div>
+    <button id="tpause" class="tb" data-g="pause" data-k="start" aria-label="Pauza" data-t-aria="Pauza">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><path class="ico-line" d="M18 14 V34 M30 14 V34"/></svg>
+    </button>
+  </div>
+
+  <script src="js/rudy.min.js"></script>
+</body>
+</html>
